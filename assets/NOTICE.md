@@ -1,0 +1,1 @@
+The static controller icon in icon.svg is original vector artwork created for this plugin. It is included for use with this plugin. It does not use the TikTok logo. TikTok is a trademark of its respective owner. This plugin is independent.
