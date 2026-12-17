@@ -1,0 +1,55 @@
+{
+  "name": "tiktok-minigame",
+  "displayName": {
+    "en": "TikTok Mini Games",
+    "zh-CN": "TikTok Mini Games"
+  },
+  "version": "0.3.0",
+  "description": {
+    "en": "Adapt game code to the TikTok Mini Games SDK, detect native exports, run TikTok DevTool CLI (ttmg check) diagnostics, and debug builds.",
+    "zh-CN": "让 Agent 为游戏接入 TikTok Mini Games SDK，检测小游戏构建目录，调用官方 ttmg check 检查并指导在 TikTok DevTool 中验证。"
+  },
+  "about": {
+    "en": "Tell the Agent what to change. It integrates TikTok Native Runtime features in source and delivers a native mini game directory. Includes built-in status and ttmg check commands, a Creator 3.8 build helper, and guidance for Unity, LayaAir, and web migration. Existing exports can go straight to debugging. No automatic uploads, submissions, or releases.",
+    "zh-CN": "在项目中说出需求。Agent 会修改游戏源码，接入海外 TikTok Native Runtime 功能，复用引擎构建流程，交付小游戏目录。内置环境检测与 ttmg check 命令，支持 Cocos Creator 3.8 构建辅助，并提供 Unity、LayaAir 和网页游戏迁移指引。已有包可直接调试。不会自动上传、提审或发布。"
+  },
+  "homepage": "https://github.com/wan88888/tiktok-minigame",
+  "icon": "assets/icon.svg",
+  "categories": [
+    "engine",
+    "publishing"
+  ],
+  "programs": {
+    "ttmg": {
+      "about": {
+        "en": "TikTok Mini Games CLI (@ttmg/cli): install with npm install -g @ttmg/cli",
+        "zh-CN": "TikTok 小游戏官方命令行（@ttmg/cli）：通过 npm install -g @ttmg/cli 安装"
+      },
+      "find": [
+        "ttmg",
+        "/opt/homebrew/bin/ttmg",
+        "/usr/local/bin/ttmg",
+        "~/.npm-global/bin/ttmg",
+        "~/.nvm/versions/node/*/bin/ttmg",
+        "~/.bun/bin/ttmg",
+        "~/AppData/Roaming/npm/ttmg.cmd"
+      ]
+    }
+  },
+  "skills": "skills",
+  "entries": "./entries.mjs",
+  "try": [
+    {
+      "en": "Adapt this game to TikTok Mini Games, build it with its engine and verify it in TikTok DevTool.",
+      "zh-CN": "把当前游戏适配到 TikTok Mini Games，用原引擎构建，再用官方 DevTool 验证。"
+    },
+    {
+      "en": "Add rewarded video for TikTok. Grant rewards only after completion and preserve the other platforms.",
+      "zh-CN": "给 TikTok 版接入激励视频，只有完整看完才发奖励，保留其他渠道逻辑。"
+    },
+    {
+      "en": "Debug a black screen in my existing TikTok Mini Games export using DevTool. Skip the rebuild.",
+      "zh-CN": "我已有 TikTok 小游戏包，直接用 DevTool 排查启动黑屏，不要重新打包。"
+    }
+  ]
+}

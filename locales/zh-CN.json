@@ -1,8 +1,0 @@
-{
-  "name": "TikTok Mini Games",
-  "description": "让 Agent 为游戏接入 TikTok Mini Games SDK，用原引擎构建并在官方 DevTool 验证。",
-  "longDescription": "在项目中说出需求。Agent 会修改游戏源码，接入海外 TikTok 平台功能，复用引擎构建流程，交付小游戏目录。已有包可直接调试。支持 Cocos Creator 3.8，并提供 Unity、LayaAir 和网页游戏迁移指引。不会自动上传、提审或发布。",
-  "example.1": "把当前游戏适配到 TikTok Mini Games，用原引擎构建，再用官方 DevTool 验证。",
-  "example.2": "给 TikTok 版接入激励视频，只有完整看完才发奖励，保留其他渠道逻辑。",
-  "example.3": "我已有 TikTok 小游戏包，直接用 DevTool 排查启动黑屏，不要重新打包。"
-}

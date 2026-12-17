@@ -22,7 +22,14 @@ node "SKILL_DIR/scripts/build-cocos.mjs" "PROJECT"
 
 ## TikTok DevTool
 
-在小游戏导出根目录使用官方 @ttmg/cli。读取 ttmg check --help 及 ttmg dev --help 后使用支持的选项。Creator 可用 ttmg check --ai，Unity 可用 ttmg check --unity。排查实际诊断，核对[当前包体与开发配置](https://developers.tiktok.com/docs/en/debug-your-mini-game)。没有 CLI 时仍检查文件和构建日志，按[快速入门](https://developers.tiktok.com/docs/en/mini-games-quickstart)引导安装。
+在小游戏导出根目录使用官方 `@ttmg/cli`，或直接调用本插件内置的 OhMyGame v3 命令：
+
+~~~sh
+omg tiktok-minigame status
+omg tiktok-minigame check build/tiktok/<batch>/game --mode ai    # Creator 用 ai，Unity 用 unity
+~~~
+
+`omg tiktok-minigame check` 会先校验基础入口文件（非空 `game.js`、合法 JSON 的 `game.json` 与 `project.config.json`、拦截根级 `index.html` 网页包），再运行官方 `ttmg check`。若需直接运行 CLI，请先读取 `ttmg check --help` 及 `ttmg dev --help` 后使用支持的选项（Creator 可用 `ttmg check --ai`，Unity 可用 `ttmg check --unity`）。排查实际诊断，核对[当前包体与开发配置](https://developers.tiktok.com/docs/en/debug-your-mini-game)。没有 CLI 时可先检查构建产物和日志，并按[快速入门](https://developers.tiktok.com/docs/en/mini-games-quickstart)引导安装（自定义 CLI 路径可用 `omg plugin program tiktok-minigame ttmg <path>`）。
 
 用户要求调试时，核对 project.config.json 的 appid 与 Portal 游戏 ID，由用户本人执行 ttmg login。使用已确认的公开 Client Key 替换 CLIENT_KEY，在导出目录运行以下命令。
 

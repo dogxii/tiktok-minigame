@@ -1,8 +1,0 @@
-{
-  "name": "TikTok Mini Games",
-  "description": "Adapt game code to the TikTok Mini Games SDK, build with the engine and test in TikTok DevTool.",
-  "longDescription": "Tell the Agent what to change. It integrates TikTok features in source and delivers a native mini game directory. Existing exports can go straight to debugging. Includes a Creator 3.8 build helper and guidance for Unity, LayaAir and web migration. No automatic uploads, submissions or releases.",
-  "example.1": "Adapt this game to TikTok Mini Games, build it with its engine and verify it in TikTok DevTool.",
-  "example.2": "Add rewarded video for TikTok. Grant rewards only after completion and preserve the other platforms.",
-  "example.3": "Debug a black screen in my existing TikTok Mini Games export using DevTool. Skip the rebuild."
-}
